@@ -1,0 +1,215 @@
+/* General Styles */
+body {
+  background: url("generated-image (6).png") center/cover no-repeat;
+  margin: 0;
+  font-family: serif, sans-serif;
+  color: #272C33;
+}
+
+/* ==== College Logo Font ==== */
+.logo-text {
+  font-family: 'Times New Roman', Times, serif; /* 🔹 Changed font */
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #232327;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Top Navbar */
+.top-navbar {
+  background: rgb(50, 50, 141);
+  color: white;
+  padding: 10px 30px;
+  font-size: 0.95em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Times New Roman', Times, serif; /* 🔹 Changed font */
+}
+
+.top-navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+  font-family: 'Times New Roman', Times, serif; /* 🔹 Changed font */
+}
+
+.top-navbar a:hover {
+  text-decoration: underline;
+}
+
+/* Navbar */
+header {
+  background-color: #f8f5fc;
+  color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  font-family: 'Times New Roman', Times, serif; /* 🔹 Changed font */
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+}
+
+header .logo img {
+  height: 120px;
+  margin-right: 30px;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+header nav a {
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+  font-family: 'Times New Roman', Times, serif; /* 🔹 Changed font */
+}
+
+header nav a.active {
+  text-decoration: underline;
+}
+
+header nav a:hover {
+  color: #ff00f2;
+}
+
+/* Links Navbar */
+.links-navbar {
+  background-color: #1c1a8b; 
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+  width: 100%;
+  padding: 12px 0;
+  text-align: center;
+  font-size: 1.08em;
+  font-family: 'Times New Roman', Times, serif; /* 🔹 Changed font */
+}
+
+.links-navbar .links-nav-content a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 0 20px;
+  padding: 8px 24px;
+  border-radius: 5px;
+  display: inline-block;
+  transition: transform 0.18s ease, color 0.18s ease;
+  font-family: 'Times New Roman', Times, serif; /* 🔹 Changed font */
+}
+
+.links-navbar .links-nav-content a:hover,
+.links-navbar .links-nav-content a:focus {
+  background-color: #f2f0ea;
+  color: #b85042;
+}
+
+/* Hero Section */
+.hero {
+  background: url("courses.jpg") center/cover no-repeat;
+  position: relative;
+  color: #222;
+  min-height: 350px;
+  display: flex;
+  align-items: right;
+  font-family: 'Times New Roman', Times, serif; /* 🔹 Changed font */
+}
+
+.hero-text {
+  max-width: 50vw;
+  text-align: right;
+  padding: 30px 60px;
+  border-radius: 12px;
+  margin-left: 45vw;
+}
+
+.hero-text h2 {
+  margin-top: 0;
+  font-size: 2.5em;
+  font-family: 'Times New Roman', Times, serif; /* 🔹 Changed font */
+}
+
+.hero-text p {
+  margin-top: 20px;
+  font-size: 1.1em;
+  font-family: 'Times New Roman', Times, serif; /* 🔹 Changed font */
+}
+
+/* Filters Section */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 20px;
+  background-color: #f4f4f4;
+  justify-content: center;
+  font-family: 'Times New Roman', Times, serif; /* 🔹 Changed font */
+}
+
+.filters input,
+.filters select {
+  padding: 10px;
+  border: 1px solid rgb(11, 0, 128);
+  border-radius: 5px;
+  min-width: 150px;
+  font-family: 'Times New Roman', Times, serif; /* 🔹 Changed font */
+}
+
+/* Courses Grid */
+.course-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 30px;
+  justify-content: center;
+}
+
+.course-card {
+  background-color: rgb(70, 127, 176);
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 8px 32px black;
+  width: 300px;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s;
+  font-family: 'Times New Roman', Times, serif; /* 🔹 Changed font */
+}
+
+.course-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.course-card h3 {
+  color: rgb(170, 37, 37);
+  font-family: 'Times New Roman', Times, serif; /* 🔹 Changed font */
+}
+
+.course-card:hover {
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.40);
+}
+
+/* Footer */
+footer {
+  background-color: #1d013d;
+  color: #F7F7F7;
+  text-align: center;
+  padding: 10px;
+  font-family: 'Times New Roman', Times, serif; /* 🔹 Changed font */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .filters {
+    flex-direction: column;
+    align-items: center;
+  }
+}

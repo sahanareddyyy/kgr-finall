@@ -1,0 +1,178 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin Panel - KGR Junior College</title>
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <!-- Top Navbar -->
+  <nav class="top-navbar">
+    <div class="top-nav-content">
+      <span>Call us: +91-12345 67890</span>
+      <a href="#">Student Portal</a>
+    </div>
+  </nav>
+
+  <!-- Header with Logo -->
+  <header>
+    <div class="logo">
+      <img src="KGR LOGO png.png" alt="KGR Logo">
+      <h1>KGR VOCATIONAL JUNIOR COLLEGE</h1>
+    </div>
+  </header>
+
+  <!-- Main Navigation -->
+  <nav class="links-navbar">
+   <div class="links-nav-content">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="courses.html">Courses</a>
+    <a href="admissions.html">Admissions</a>
+    <a href="contact.html">Contact</a>
+    <a class="active" href="login.html">Admin Panel</a>
+    </div>
+  </nav>
+
+  <div class="admin-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-logo">
+        <img src="KGR LOGO png.png" alt="KGR Logo" />
+        <h2>KGR Admin</h2>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="#" class="active">Dashboard</a></li>
+          <li><a href="#">Manage Students</a></li>
+          <li><a href="#">Manage Courses</a></li>
+          <li><a href="#">Admissions</a></li>
+          <li><a href="#">Faculty</a></li>
+          <li><a href="#">Reports</a></li>
+          <li><a href="#">Settings</a></li>
+          <li><a href="#login">Login</a></li>
+          <li><a href="#forgot-password">Forgot Password</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="main-header">
+        <h1>Dashboard</h1>
+      </header>
+
+      <!-- Overview Cards -->
+      <section class="overview-cards">
+        <div class="card">
+          <h3>Total Students</h3>
+          <p>1,250</p>
+        </div>
+        <div class="card">
+          <h3>New Admissions</h3>
+          <p>75</p>
+        </div>
+        <div class="card">
+          <h3>Courses Offered</h3>
+          <p>12</p>
+        </div>
+        <div class="card">
+          <h3>Faculty Members</h3>
+          <p>45</p>
+        </div>
+      </section>
+
+      <!-- Courses Section -->
+      <section class="courses">
+        <h2>Courses Offered</h2>
+        <div class="course-grid">
+          <div class="course-card">
+            <img src="admin panel 3.jpg" alt="MLT">
+            <h3>Medical Lab Technician (MLT)</h3>
+          </div>
+          <div class="course-card">
+            <img src="admin panel 2.jpg" alt="MPHW">
+            <h3>Multi-Purpose Health Worker (MPHW)</h3>
+          </div>
+          <div class="course-card">
+            <img src="admin panel 1.webp" alt="Computer Science">
+            <h3>Computer Science</h3>
+          </div>
+        </div>
+      </section>
+
+      <!-- Recent Activities -->
+      <section class="recent-activities">
+        <h2>Recent Activities</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Activity</th>
+              <th>User</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2025-08-18</td>
+              <td>New student registration</td>
+              <td>admin</td>
+            </tr>
+            <tr>
+              <td>2025-08-17</td>
+              <td>Course MLT updated</td>
+              <td>faculty01</td>
+            </tr>
+            <tr>
+              <td>2025-08-16</td>
+              <td>Admission form reviewed</td>
+              <td>admin</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Quick Actions -->
+      <section class="actions">
+        <h2>Quick Actions</h2>
+        <form>
+          <label for="add-course">Add New Course</label>
+          <input type="text" id="add-course" placeholder="Course Name" />
+
+          <label for="add-student">Add New Student</label>
+          <input type="text" id="add-student" placeholder="Student Name" />
+
+          <button type="submit" class="btn-submit">Save</button>
+        </form>
+      </section>
+
+      <!-- Login Section -->
+      <section id="login" class="login-section">
+        <h2>Admin Login</h2>
+        <form>
+          <label for="username">Username</label>
+          <input type="text" id="username" placeholder="Enter Username" required>
+
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter Password" required>
+
+          <button type="submit" class="btn-submit">Login</button>
+          <p><a href="#forgot-password">Forgot Password?</a></p>
+        </form>
+      </section>
+
+      <!-- Forgot Password Section -->
+      <section id="forgot-password" class="forgot-password-section">
+       
+        <form>
+          <label for="email">Enter your registered email</label>
+          <input type="email" id="email" placeholder="example@mail.com" required>
+
+          <button type="submit" class="btn-submit">Reset Password</button>
+        </form>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

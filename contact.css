@@ -1,0 +1,210 @@
+/* General Styles */
+body {
+     background: url("contact image 1.webp") center/cover no-repeat;;
+    margin: 0;
+    font-family: serif, sans-serif;
+    color:#272C33;
+}
+/*top navbar*/
+.top-navbar {
+  background:rgb(50, 50, 141);
+  color: white;
+  padding: 10px 30px;
+  font-size: 0.95em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+.top-navbar a:hover {
+  text-decoration: underline;
+}
+
+
+/* Navbar */
+header {
+    background-color:#f8f5fc;
+    color:black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+}
+
+header .logo img {
+    height: 120px;
+    margin-right: 30px;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+header nav a {
+    color:black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav a.active {
+    text-decoration: underline;
+}
+
+header nav a:hover {
+    color: #ff00f2;
+}
+
+
+
+
+
+
+
+
+
+
+.links-navbar {
+  background-color: #1c1a8b; 
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+  width: 100%;
+  padding: 12px 0;
+  text-align: center;
+  font-size: 1.08em;
+}
+
+.links-navbar .links-nav-content a {
+  color:white; /* Dark slate color for text */
+  text-decoration: none;
+  font-weight: 600;
+  margin: 0 20px;
+  padding: 8px 24px;
+  border-radius: 5px;
+  display: inline-block;
+  transition:transform 0.18s ease, color 0.18s ease;
+}
+
+.links-navbar .links-nav-content a:hover,
+.links-navbar .links-nav-content a:focus {
+  background-color: #f2f0ea; /* Light cream background on hover */
+  color: #b85042; /* Deep terracotta for hovered text */
+}
+
+/* Hero Section */
+.hero {
+  background: url("contact-hero.jpg") center/cover no-repeat;
+  min-height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+}
+.hero-text h2 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+.hero-text p {
+  font-size: 1.2em;
+}
+
+/* Contact Section */
+.contact-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  padding: 60px 10%;
+  gap: 40px;
+  background: #fffefaee;
+}
+.contact-info, .contact-form {
+  flex: 1 1 350px;
+}
+.contact-info h2, .contact-form h2 {
+  color: #1c1a8b;
+  margin-bottom: 15px;
+}
+
+/* Contact Info */
+.contact-info p {
+  margin: 8px 0;
+  font-size: 1.05em;
+}
+
+/* Contact Form */
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.contact-form input, .contact-form textarea {
+  padding: 12px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 1em;
+}
+.contact-form input:focus, .contact-form textarea:focus {
+  border-color: #1c1a8b;
+  outline: none;
+}
+.contact-form button {
+  background: #1c1a8b;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.contact-form button:hover {
+  background: #b85042;
+}
+
+/* Map Section */
+.detail-section{
+  border: none;
+  color: #f7f7f7;
+  text-align:left;
+  width: 100%;
+  height: 350px;
+  margin-top: 20px;
+}
+
+/* Footer */
+footer {
+  background-color: #1d013d;
+  color: #f7f7f7;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-section {
+    flex-direction: column;
+    text-align: center;
+  }
+  .contact-form form {
+    align-items: center;
+  }
+  .contact-form input, .contact-form textarea {
+    width: 90%;
+  }
+}

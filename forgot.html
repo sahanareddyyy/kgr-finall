@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Forgot Password - KGR Junior College</title>
+  <link rel="stylesheet" href="admin.css" />
+  <style>
+    .forgot-container {
+      max-width: 400px;
+      margin: 50px auto;
+      padding: 2rem;
+      background: #f9f9f9;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+    .forgot-container h2 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+    .forgot-container label {
+      display: block;
+      margin-top: 1rem;
+    }
+    .forgot-container input {
+      width: 100%;
+      padding: 0.5rem;
+      margin-top: 0.5rem;
+    }
+    .btn-submit {
+      margin-top: 1.5rem;
+      padding: 0.7rem;
+      width: 100%;
+      background-color: #005baa;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .btn-submit:hover {
+      background-color: #004080;
+    }
+  </style>
+</head>
+<body>
+  <div class="forgot-container">
+    <h2>Reset Password</h2>
+    <form id="forgotForm">
+      <label for="phone">Enter your registered mobile number</label>
+      <input type="tel" id="phone" placeholder="+91xxxxxxxxxx" required />
+
+      <button type="button" class="btn-submit" onclick="sendCode()">Send Code</button>
+
+      <div id="verify-section" style="display: none;">
+        <label for="smsCode">Enter verification code</label>
+        <input type="text" id="smsCode" placeholder="Enter 6-digit code" />
+
+        <button type="button" class="btn-submit" onclick="verifyCode()">Verify & Reset</button>
+      </div>
+    </form>
+  </div>
+
+  <script>
+    function sendCode() {
+      const phone = document.getElementById('phone').value;
+      if (!phone) {
+        alert("Please enter your phone number.");
+        return;
+      }
+
+      // Simulate sending SMS code
+      alert("A verification code has been sent to " + phone);
+      
+      // Show the verification section
+      document.getElementById('verify-section').style.display = 'block';
+    }
+
+    function verifyCode() {
+      const code = document.getElementById('smsCode').value;
+      if (code === "123456") {
+        alert("Code verified. Redirecting to password reset...");
+        // Redirect or show password reset form
+        window.location.href = "reset-password.html";
+      } else {
+        alert("Invalid code. Please try again.");
+      }
+    }
+  </script>
+</body>
+</html>

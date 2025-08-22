@@ -1,0 +1,297 @@
+/* General Styles */
+body {
+    background: url("image\ 9.avif") center/cover no-repeat;
+    margin: 0;
+    font-family: serif, sans-serif;
+    color:black;
+}
+
+/* ==== College Logo Font ==== */
+.logo-text {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: black;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/*top navbar*/
+.top-navbar {
+  background:rgb(50, 50, 141);
+  color: white;
+  padding: 10px 30px;
+  font-size: 0.95em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+.top-navbar a:hover {
+  text-decoration: underline;
+}
+
+/* Navbar */
+header {
+  background-color: #f8f5fc;
+  color: rgb(7, 7, 8);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+}
+
+header .logo img {
+  height: 120px;
+  margin-right: 30px;
+}
+
+header nav ul {
+  list-style: none;
+  font-family: 'Times New Roman', Times, serif;
+  display: flex;
+  gap: 20px;
+}
+
+header nav a {
+  color: rgb(6, 1, 1);
+  text-decoration: none;
+  
+  font-weight: bold;
+}
+
+header nav a.active {
+  text-decoration: underline;
+}
+
+header nav a:hover {
+  color: #ff00f2;
+}
+
+/* Links Navbar */
+.links-navbar {
+  background-color: #1c1a8b; 
+  
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+  width: 100%;
+  padding: 12px 0;
+  text-align: center;
+  font-size: 1.08em;
+}
+
+.links-navbar .links-nav-content a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 0 20px;
+  padding: 8px 24px;
+  border-radius: 5px;
+  display: inline-block;
+  transition: transform 0.18s ease, color 0.18s ease;
+}
+
+.links-navbar .links-nav-content a:hover,
+.links-navbar .links-nav-content a:focus {
+  background-color: #f2f0ea;
+  color: #b85042;
+}
+
+/* Hero Section */
+.hero {
+    background: url("admissions-hero.jpg") center/cover no-repeat;
+    color:white;
+    text-align: center;
+    padding: 80px 20px;
+    background-blend-mode: darken;
+}
+
+.hero h2 {
+    font-size: 2.5em;
+}
+
+.hero p {
+    font-size: 1.2em;
+}
+
+
+/* Process Section */
+.process {
+    padding: 60px 20px;
+    background: linear-gradient(to right, #cce9f7, #e9f7fc);
+    text-align: center;
+}
+
+.process h3 {
+    color: rgb(14, 5, 34);
+    margin-bottom: 40px;
+    font-size: 2rem;
+}
+
+/* Timeline Layout */
+.timeline {
+    position: relative;
+    max-width: 700px;
+    margin: auto;
+    padding-left: 30px;
+    border-left: 4px solid rgb(43, 0, 128);
+}
+
+.timeline-item {
+    position: relative;
+    margin: 30px 0;
+    padding-left: 40px;
+    text-align: left;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -12px;
+    top: 5px;
+    width: 20px;
+    height: 20px;
+    background: rgb(43, 0, 128);
+    border-radius: 50%;
+    border: 3px solid white;
+    box-shadow: 0 0 0 2px rgb(43, 0, 128);
+}
+
+.timeline-item h4 {
+    margin: 0 0 8px;
+    color: rgb(21, 0, 128);
+    font-size: 1.2rem;
+}
+
+.timeline-item p {
+    margin: 0;
+    color: #333;
+    font-size: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .timeline {
+        padding-left: 15px;
+        border-left: 3px solid rgb(43, 0, 128);
+    }
+    .timeline-item {
+        padding-left: 30px;
+    }
+}
+
+
+
+
+
+
+
+
+
+ 
+
+/* ===== Admission Form Section ===== */
+.form-section {
+    padding: 40px 20px;
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    margin: 20px auto;
+    width: 95%;
+    max-width: 1100px;
+}
+
+.form-section h3 {
+    text-align: center;
+    color: rgb(60, 0, 128);
+    margin-bottom: 20px;
+}
+
+/* Two column layout */
+.form-container {
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+/* Info Box */
+.info-box {
+    flex: 1;
+    min-width: 280px;
+    background:white;
+    padding: 20px;
+    border: 1px solid white;
+    border-radius: 10px;
+    font-size: 0.95em;
+    line-height: 1.6;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Form */
+form {
+    flex: 1;
+    min-width: 300px;
+    max-width: 450px;
+    background-color:whitesmoke;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px  white;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    font-size: 0.95em;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid rgb(28, 0, 128);
+    border-radius: 5px;
+    font-size: 0.9em;
+}
+
+button {
+    margin-top: 15px;
+    background-color: rgb(55, 0, 128);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #1a0432;
+}
+
+/* Footer */
+footer {
+    background-color: rgb(24, 13, 58);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .form-container {
+        flex-direction: column;
+    }
+}
